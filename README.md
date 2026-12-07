@@ -50,8 +50,6 @@
 
 <p align="center"><sub>TILAK SADHUKHAN</sub></p>
 
-<p align="center"><sub>TILAK SADHUKHAN · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=tri7aan">GitSkins</a></sub></p>
-
 <!-- gitskins:architecture -->
 ### How [GUIDIFY](https://github.com/TRI7AAN/GUIDIFY) works
 
